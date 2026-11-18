@@ -1,10 +1,36 @@
 # Community Plugins for Red Hat AI
 
-> AI moves fast. Enterprise platforms need stability. Community Plugins bridge the gap.
+<div align="center">
 
-Quick setup instructions available [here](https://github.com/rh-ai-community-plugins/community-plugins-catalog#quick-start)
+<table>
+  <tr>
+    <td align="center" width="30%">
+      <h2>⚡</h2>
+      <strong>AI moves fast</strong>
+      <br>
+      <sub>models, stacks, patterns shift weekly</sub>
+    </td>
+    <td align="center" width="5%"><h3>→</h3></td>
+    <td align="center" width="30%">
+      <h2>🏛️</h2>
+      <strong>Enterprise needs stability</strong>
+      <br>
+      <sub>governance, security, lifecycle guarantees</sub>
+    </td>
+    <td align="center" width="5%"><h3>→</h3></td>
+    <td align="center" width="30%">
+      <h2>🔌</h2>
+      <strong>Community Plugins</strong><br>
+      <strong>bridge the gap</strong>
+      <br>
+      <sub>ephemeral capabilities without touching core</sub>
+    </td>
+  </tr>
+</table>
 
-**[Browse the Plugin Catalog](https://rh-ai-community-plugins.github.io/charter)** — discover, compare, and install community plugins for Red Hat OpenShift AI.
+<sub>Quick  <a href="https://github.com/rh-ai-community-plugins/community-plugins-catalog#quick-start"><strong>setup instructions</strong></a> or <a href="https://rh-ai-community-plugins.github.io/charter"><strong>browse the Catalog →</strong></a></sub>
+
+</div>
 
 This organization hosts the repositories behind the Red Hat AI Community Plugins.
 Plugins add new, possibly ephemeral capabilities without touching the core supported platform. Simple install, simple removal.
