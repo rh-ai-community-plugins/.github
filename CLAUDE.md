@@ -12,11 +12,17 @@ The organization hosts community plugins for the Red Hat OpenShift AI (RHOAI) da
 
 | Repo | Purpose |
 |------|---------|
-| `charter` | Governance, plugin spec, submission process, plugin catalog (`plugins.yaml`) |
-| `hello-plugin-world` | Reference/template plugin — minimal Hello World dashboard page |
-| `hermes-agent-deployer` | Deploy and manage Hermes Agent instances from the RHOAI dashboard |
-| `kueue-visualizer` | Visualize Kueue workload scheduling (queue topology, capacity, workloads) |
-| `.github` | This repo — org profile and org-wide config |
+|`charter`|Governance, plugin spec, submission process, plugin catalog (`plugins.yaml`)|
+|`community-plugins-catalog`|Dashboard plugin to discover, install, upgrade, and manage community plugins|
+|`hello-world`|Reference/template plugin — minimal Hello World dashboard page|
+|`maaspal`|Test, probe, and verify MaaS policies, access, and rate limits on a live RHOAI cluster|
+|`brewet`|S3 and PVC storage management — browse, upload, download, transfer files across storage backends|
+|`kueue-visualizer`|Kueue queue topology, workload scheduling status, cohort borrowing, resource flavor mapping|
+|`quickstarts-manager`|Browse, deploy, and manage AI Quickstarts from the rh-ai-quickstart org|
+|`apache-superset`|Deploy Apache Superset on-demand and embed dashboards inline|
+|`gpu-booking`|GPU quota reservation (full GPUs or MIG slices) with Kueue integration|
+|`hermes-agent-deployer`|Deploy and manage Hermes Agent instances (dormant; not in catalog)|
+|`.github`|Org profile and org-wide config|
 
 ## Key Concepts
 

@@ -45,6 +45,7 @@ Governance, plugin spec, submission process, and the plugin catalog, head to the
 |--------|-------------|
 | **[community-plugins-catalog](https://github.com/rh-ai-community-plugins/community-plugins-catalog)** | Discover, install, upgrade, and manage community plugins for the RHOAI Dashboard |
 | **[hello-world](https://github.com/rh-ai-community-plugins/hello-world)** | A reference implementation and scaffold plugin for the RHOAI Dashboard |
+| **[gpu-booking](https://github.com/rh-ai-community-plugins/gpu-booking)** | Reserve GPU quota (full GPUs or MIG slices) for a time window — Kueue-backed queues provisioned and cleaned up automatically |
 | **[maaspal](https://github.com/rh-ai-community-plugins/maaspal)** | Test, probe, and verify Models as a Service (MaaS) policies, access, and rate limits on a live RHOAI cluster |
 | **[brewet](https://github.com/rh-ai-community-plugins/brewet)** | S3 and PVC storage management for Red Hat OpenShift AI — browse, upload, download, and transfer files across storage backends |
 | **[kueue-visualizer](https://github.com/rh-ai-community-plugins/kueue-visualizer)** | Kueue queue visibility for the RHOAI Dashboard — queue topology, workload scheduling status, cohort borrowing, and resource flavor mapping |
